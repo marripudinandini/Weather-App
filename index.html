@@ -1,0 +1,388 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Application</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="weather-app">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <a class="brand">
+            <span>☀</span>Skycast
+        </a>
+
+        <p class="menu-title">WORKSPACE</p>
+
+        <nav>
+            <a class="active" href="#overview">
+                ▦ Overview
+            </a>
+
+
+            <a href="#highlights">
+                ✧ Highlights
+            </a>
+            <a href="#forecast">
+                ◷ Forecast
+            </a>
+
+        </nav>
+
+        <div class="tip">
+            <h3>✦ Weather tip</h3>
+
+            <p>
+                Check the UV heat index before stepping out.
+                Remember your sunscreen!
+            </p>
+        </div>
+
+    </aside>
+
+
+    <!-- Main content -->
+    <main class="main" id="overview">
+
+        <!-- Header -->
+        <header class="topbar">
+
+            <div>
+                <p class="eyebrow">
+                    SUNDAY, DECEMBER 6
+                </p>
+
+                <h1>Weather overview</h1>
+
+                <p class="muted">
+                    Here's what the sky looks like today.
+                </p>
+            </div>
+
+            <div class="welcome">
+                <span>N</span>
+                Welcome back
+            </div>
+
+        </header>
+
+
+        <!-- Search bar -->
+        <form class="search" action="#" method="get">
+
+            <label for="city" class="sr-only">
+                Search city
+            </label>
+
+            <span>⌕</span>
+
+            <input
+                type="search"
+                id="city"
+                name="city"
+                placeholder="Search for a city..."
+            >
+
+            <button type="submit">
+                Search
+            </button>
+
+        </form>
+
+
+        <!--  weather -->
+        <section class="hero">
+
+            <div>
+
+                <p>
+                    ⌖ Hyderabad, India
+                </p>
+
+                <div class="condition">
+                    Mostly sunny
+                </div>
+
+                <div class="temperature">
+                    29<span>°</span>
+                </div>
+
+                <small>
+                    Feels like 32° • H: 31° L: 24°
+                </small>
+
+            </div>
+
+
+            <!-- illustration -->
+            <div class="weather-art">
+
+                <i class="sun"></i>
+
+                <i class="cloud cloud-back"></i>
+
+                <i class="cloud cloud-front"></i>
+
+            </div>
+
+            <div class="note">
+                ✦ A lovely day to be outside
+            </div>
+
+        </section>
+
+
+        <!-- Highlights -->
+        <section class="content-grid" id="highlights">
+
+            <article class="panel">
+
+                <div class="section-head">
+
+                    <div>
+                        <p class="eyebrow">RIGHT NOW</p>
+                        <h2>Today's highlights</h2>
+                    </div>
+
+                    <span class="pill">
+                        Sample data
+                    </span>
+
+                </div>
+
+
+                <div class="metrics">
+
+                    <div class="metric">
+
+                        <label>Humidity</label>
+
+                        <strong>68<small>%</small></strong>
+
+                        <p>Comfortable range</p>
+
+                        <div class="meter">
+                            <i style="width:68%"></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric">
+
+                        <label>Wind speed</label>
+
+                        <strong>12<small> km/h</small></strong>
+
+                        <p>Light breeze</p>
+
+                        <div class="meter">
+                            <i style="width:38%"></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric">
+
+                        <label>UV index</label>
+
+                        <strong>6<small> / 10</small></strong>
+
+                        <p>High – use sun protection</p>
+
+                        <div class="meter">
+                            <i style="width:60%"></i>
+                        </div>
+
+                    </div>
+
+
+                    <div class="metric">
+
+                        <label>Visibility</label>
+
+                        <strong>10<small> km</small></strong>
+
+                        <p>Clear conditions</p>
+
+                        <div class="meter">
+                            <i style="width:90%"></i>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </article>
+
+
+            <!-- Sunrise  sunset -->
+            <article class="panel daylight">
+
+                <p class="eyebrow">DAYLIGHT</p>
+
+                <h2>Sunrise &amp; sunset</h2>
+
+                <div class="sun-track">
+
+                    <span>🌅</span>
+                
+                     <i></i>
+                   
+
+                    <span>🌇</span>
+
+                </div>
+
+                <div class="sun-times">
+
+                    <div>
+                        <b>6:18 AM</b>
+                        <small>Sunrise</small>
+                    </div>
+
+                    <div>
+                        <b>5:32 PM</b>
+                        <small>Sunset</small>
+                    </div>
+
+                </div>
+
+                <p class="daylight-total">
+                    11h 14m
+                    <small>of daylight</small>
+                </p>
+
+            </article>
+
+        </section>
+
+
+        <!-- Fiveday forecast -->
+        <section class="panel forecast" id="forecast">
+
+            <div class="section-head">
+
+                <div>
+                    <p class="eyebrow">PLAN AHEAD</p>
+                    <h2>5-day forecast</h2>
+                </div>
+
+                <span class="muted">
+                    Temperature in °C
+                </span>
+
+            </div>
+
+
+            <div class="forecast-row">
+
+                <b>Mon<small>Dec 7</small></b>
+
+                <span class="weather-icon">☀</span>
+
+                <span class="description">Sunny</span>
+
+                <div class="range">
+                    <i style="width:88%"></i>
+                </div>
+
+                <strong>30° <small>/ 24°</small></strong>
+
+            </div>
+
+
+            <div class="forecast-row">
+
+                <b>Tue<small>Dec 8</small></b>
+
+                <span class="weather-icon">⛅</span>
+
+                <span class="description">Partly cloudy</span>
+
+                <div class="range">
+                    <i style="width:76%"></i>
+                </div>
+
+                <strong>29° <small>/ 23°</small></strong>
+
+            </div>
+
+
+            <div class="forecast-row">
+
+                <b>Wed<small>Dec 9</small></b>
+
+                <span class="weather-icon">🌦</span>
+
+                <span class="description">Showers</span>
+
+                <div class="range">
+                    <i style="width:66%"></i>
+                </div>
+
+                <strong>27° <small>/ 23°</small></strong>
+
+            </div>
+
+
+            <div class="forecast-row">
+
+                <b>Thu<small>Dec 10</small></b>
+
+                <span class="weather-icon">☁</span>
+
+                <span class="description">Cloudy</span>
+
+                <div class="range">
+                    <i style="width:72%"></i>
+                </div>
+
+                <strong>28° <small>/ 22°</small></strong>
+
+            </div>
+
+
+            <div class="forecast-row">
+
+                <b>Fri<small>Dec 11</small></b>
+
+                <span class="weather-icon">☀</span>
+
+                <span class="description">Sunny</span>
+
+                <div class="range">
+                    <i style="width:84%"></i>
+                </div>
+
+                <strong>30° <small>/ 24°</small></strong>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            SkyCast • Your little window to the weather
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>
